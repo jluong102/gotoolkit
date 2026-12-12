@@ -7,3 +7,9 @@ check:
 
 test: check
 	@go test -v ./...
+
+gha: 
+	@echo "Running GHA validation"
+	@go vet ./...
+	@go test -v ./...
+	@echo "GHA validation complete"
