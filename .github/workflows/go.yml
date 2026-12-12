@@ -10,5 +10,5 @@ jobs:
       - name: Checkout Code
         uses: actions/checkout@v7
       - name: Run validation
-        run: make test
+        run: make gha 
 ...
