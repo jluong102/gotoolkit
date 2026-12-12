@@ -1,0 +1,11 @@
+---
+name: Package Validation
+run-name: ${{ github.actor }} is running
+on:
+  - push
+jobs:
+  validation:
+    runs-on: ubuntu-latest
+    steps:
+      - run: make test
+...
