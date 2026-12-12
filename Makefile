@@ -1,0 +1,9 @@
+
+.PHONY: check test
+check:
+	@go mod tidy
+	@go fmt ./...
+	@go vet ./...	
+
+test: check
+	@go test -v ./...
